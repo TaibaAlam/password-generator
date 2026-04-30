@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>password Generator</title>
+    <link rel = "stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="main-container">
+        <div class="container">
+            <h3 style="color: #fff;">Password Generator</h3>
+            <label for="output" style="color: #fff;">Password: </label>
+
+            <input type="text" class="output" data-icon="Refresh">
+            <button onclick="window.location.reload();" class="refresh">refresh</button>
+
+            <h2 style="color: white;">Fill the informations below</h2>
+            <div class="info">
+
+                <ul class="wrapper">
+                    <input type="range" class="length"> 
+                    <p>Character Length: <span id='lengthValue'></span><span class="lengthResponse"></span></p>
+                    <li><input type="checkbox" class="key1"> Include Uppercase letters.</li>
+                    <li><input type="checkbox" class="key2"> Include Lowercase letters.</li>
+                    <li><input type="checkbox" class="key3"> Include Numbers.</li>
+                    <li><input type="checkbox" class="key4"> Include Special Characters.</li>
+                </ul>
+
+                <button id="submit">Generate</button>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="server.js"></script>
+
+</html>
